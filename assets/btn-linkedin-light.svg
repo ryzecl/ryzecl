@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 56" width="236" height="56" role="img" aria-labelledby="btn-li-light-title">
+  <title id="btn-li-light-title">Open LinkedIn Profile</title>
+  <rect x="8" y="8" width="224" height="44" rx="3" fill="#111111" />
+  <rect x="4" y="4" width="224" height="44" rx="3" fill="#FFFFFF" stroke="#111111" stroke-width="2.5" />
+  <text x="116" y="31" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="800" fill="#111111" text-anchor="middle" letter-spacing="0.8">LINKEDIN</text>
+</svg>

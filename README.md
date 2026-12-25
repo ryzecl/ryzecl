@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ferryhendriawan.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg" /><img alt="Open Portfolio Site" src="./assets/btn-portfolio-light.svg" height="46" /></picture></a>&nbsp;&nbsp;<a href="mailto:ferrynoerhendriawan18@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" /><img alt="Email Ferry" src="./assets/btn-email-light.svg" height="46" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/ryzecl?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-repos-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-repos-light.svg" /><img alt="Browse All Repositories" src="./assets/btn-repos-light.svg" height="46" /></picture></a>
+  <a href="https://ferryhendriawan.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg" /><img alt="Open Portfolio Site" src="./assets/btn-portfolio-light.svg" height="46" /></picture></a>&nbsp;&nbsp;<a href="https://linkedin.com/in/ferry-noer-hendriawan"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" /><img alt="Open LinkedIn Profile" src="./assets/btn-linkedin-light.svg" height="46" /></picture></a>&nbsp;&nbsp;<a href="mailto:ferrynoerhendriawan18@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" /><img alt="Email Ferry" src="./assets/btn-email-light.svg" height="46" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/ryzecl?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-repos-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-repos-light.svg" /><img alt="Browse All Repositories" src="./assets/btn-repos-light.svg" height="46" /></picture></a>
 </p>
 
 <br />
@@ -17,6 +17,14 @@
     <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-spread-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/profile-spread-light.svg" />
     <img alt="Background: Information Systems student at Horizon University Indonesia and Co-Founder at JDNirwana. Tracks: Full-Stack Web, Backend and APIs, Cross-Platform Mobile." src="./assets/profile-spread-light.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/now-strip-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/now-strip-light.svg" />
+    <img alt="Now and Currently: IT Web Dev Intern at PAKO GROUP since Nov 2026, Co-Founder at JDNirwana (nirwana.biz.id), Spec-Driven Dev workflow." src="./assets/now-strip-light.svg" width="100%" />
   </picture>
 </p>
 
@@ -92,6 +100,20 @@
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-cut-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-cut-light.svg" />
+    <img alt="Section 05: Dev Director's Cut, double feature" src="./assets/sec-cut-light.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ticket-deadpool-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/ticket-deadpool-light.svg" /><img alt="Deadpool and Wolverine parody ticket: Maintaining legacy PHP till you're 90." src="./assets/ticket-deadpool-light.svg" width="424" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ticket-dilan-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/ticket-dilan-light.svg" /><img alt="Dilan dev parody ticket: node_modules itu berat, biar Bun aja." src="./assets/ticket-dilan-light.svg" width="424" /></picture>
+</p>
+
+<br />
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
     <img alt="Colophon: Keep exploring, build with clean code, never stop learning. Ryzecl, Horizon University Indonesia, JDNirwana." src="./assets/footer-light.svg" width="100%" />
@@ -99,5 +121,5 @@
 </p>
 
 <p align="center">
-  <a href="https://ferryhendriawan.my.id">Portfolio</a> · <a href="mailto:ferrynoerhendriawan18@gmail.com">Email</a> · <a href="https://github.com/ryzecl?tab=repositories">Repositories</a>
+  <a href="https://ferryhendriawan.my.id">Portfolio</a> · <a href="https://linkedin.com/in/ferry-noer-hendriawan">LinkedIn</a> · <a href="https://instagram.com/ryzecl">Instagram</a> · <a href="https://nirwana.biz.id">JDNirwana</a> · <a href="mailto:ferrynoerhendriawan18@gmail.com">Email</a> · <a href="https://github.com/ryzecl?tab=repositories">Repositories</a>
 </p>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 424 168" width="424" height="168" role="img" aria-labelledby="tdl-dark-title">
+  <title id="tdl-dark-title">Dilan dev parody ticket: node_modules itu berat, biar Bun aja</title>
+  <style>
+    .display { font-family: 'Arial Black', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-weight: 900; }
+    .sans { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Consolas', 'SFMono-Regular', 'Liberation Mono', monospace; }
+  </style>
+
+  <!-- Hard offset shadow matching notched ticket silhouette -->
+  <path transform="translate(5,5)" d="M 6 6 H 412 V 102 A 10 10 0 0 0 412 122 V 156 H 6 V 122 A 10 10 0 0 0 6 102 Z" fill="#6FA3FF" />
+
+  <!-- Ticket base -->
+  <path d="M 6 6 H 412 V 102 A 10 10 0 0 0 412 122 V 156 H 6 V 122 A 10 10 0 0 0 6 102 Z" fill="#161B22" stroke="#FAF6EA" stroke-width="2.5" />
+
+  <!-- Top Cobalt band -->
+  <rect x="7.25" y="7.25" width="403.5" height="33" fill="#1E3A8A" />
+  <line x1="6" y1="40.5" x2="412" y2="40.5" stroke="#FAF6EA" stroke-width="2.5" />
+  <text x="22" y="28" class="mono" font-size="11" font-weight="700" fill="#FAF6EA" letter-spacing="0.5">DILAN (DEV CUT)</text>
+  <text x="396" y="28" class="mono" font-size="10.5" font-weight="700" fill="#FFD23F" text-anchor="end">SEAT: BUN-01</text>
+
+  <!-- Quote body -->
+  <text x="24" y="71" class="sans" font-size="18.5" font-weight="800" fill="#FAF6EA">"node_modules itu berat,</text>
+  <text x="24" y="96" class="sans" font-size="18.5" font-weight="800" fill="#FAF6EA">biar Bun aja."</text>
+
+  <!-- Dashed perforation line connecting side notches -->
+  <line x1="16" y1="112" x2="402" y2="112" stroke="#FAF6EA" stroke-width="1.8" stroke-dasharray="6 5" opacity="0.65" />
+
+  <!-- Bottom stub -->
+  <text x="24" y="139" class="mono" font-size="11" font-weight="700" fill="#C4BEB0" letter-spacing="0.4">RUNTIME: BUN / TS</text>
+  <rect x="278" y="123" width="118" height="23" rx="3" fill="#FFD23F" stroke="#111111" stroke-width="1.8" />
+  <text x="337" y="139" class="mono" font-size="10.5" font-weight="700" fill="#111111" text-anchor="middle" letter-spacing="0.4">RATED: FAST</text>
+</svg>
