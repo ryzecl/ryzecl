@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 315" width="880" height="315" role="img" aria-labelledby="hero-light-title">
+  <title id="hero-light-title">Ferry Noer Hendriawan, Information Systems student, Full-Stack Developer and Co-Founder at JDNirwana</title>
+  <style>
+    .display { font-family: 'Arial Black', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-weight: 900; }
+    .sans { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Consolas', 'SFMono-Regular', 'Liberation Mono', monospace; }
+    @keyframes plateIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes stampSlap {
+      0% { opacity: 0; transform: rotate(-6deg) scale(1.08); }
+      100% { opacity: 1; transform: rotate(-2.5deg) scale(1); }
+    }
+    .anim-plate { animation: plateIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) 1 both; }
+    .anim-card { animation: plateIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.12s 1 both; }
+    .anim-stamp { transform-origin: 704px 246px; animation: stampSlap 0.4s cubic-bezier(0.22, 1, 0.36, 1) 0.25s 1 both; }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <!-- Hard offset shadow -->
+  <rect x="14" y="14" width="858" height="293" fill="#111111" />
+
+  <!-- Outer poster frame -->
+  <rect x="8" y="8" width="858" height="293" fill="#FFFDF5" stroke="#111111" stroke-width="3" />
+
+  <!-- Masthead strip -->
+  <rect x="9.5" y="9.5" width="855" height="37" fill="#FFFFFF" />
+  <line x1="8" y1="46" x2="866" y2="46" stroke="#111111" stroke-width="2.5" />
+
+  <!-- Corner print crop marks -->
+  <g stroke="#111111" stroke-width="1.5">
+    <line x1="16" y1="27" x2="24" y2="27" />
+    <line x1="20" y1="23" x2="20" y2="31" />
+    <line x1="850" y1="27" x2="858" y2="27" />
+    <line x1="854" y1="23" x2="854" y2="31" />
+    <line x1="16" y1="286" x2="24" y2="286" />
+    <line x1="20" y1="282" x2="20" y2="290" />
+    <line x1="850" y1="286" x2="858" y2="286" />
+    <line x1="854" y1="282" x2="854" y2="290" />
+  </g>
+
+  <!-- Masthead text -->
+  <text x="34" y="32" class="mono" font-size="12" font-weight="700" fill="#111111" letter-spacing="0.8">ISSUE 01 // @RYZECL</text>
+  <text x="840" y="32" class="mono" font-size="11.5" font-weight="700" fill="#4A4A44" text-anchor="end" letter-spacing="0.5">HORIZON UNIVERSITY INDONESIA · INFORMATION SYSTEMS</text>
+
+  <!-- Left zone: Display identity -->
+  <g class="anim-plate">
+    <text x="34" y="122" class="display" font-size="44" fill="#111111" letter-spacing="-0.5">FERRY NOER</text>
+
+    <!-- Ochre highlight plate behind surname -->
+    <rect x="30" y="135" width="408" height="54" fill="#FFD23F" stroke="#111111" stroke-width="2.5" />
+    <text x="42" y="177" class="display" font-size="44" fill="#111111" letter-spacing="-0.5">HENDRIAWAN</text>
+
+    <text x="34" y="219" class="sans" font-size="17" font-weight="800" fill="#111111">Full-Stack Developer &amp; Co-Founder at JDNirwana</text>
+    <text x="34" y="246" class="sans" font-size="14" font-weight="500" fill="#4A4A44">Building web apps with Laravel &amp; Next.js, Go APIs, and Flutter mobile apps.</text>
+
+    <line x1="34" y1="266" x2="532" y2="266" stroke="#111111" stroke-width="1.5" />
+    <text x="34" y="286" class="mono" font-size="12" font-weight="700" fill="#1D4ED8" letter-spacing="0.6">WEB · BACKEND APIS · CROSS-PLATFORM MOBILE</text>
+  </g>
+
+  <!-- Right zone: Cobalt spec plate -->
+  <g class="anim-card">
+    <rect x="598" y="82" width="236" height="146" fill="#111111" />
+    <rect x="592" y="76" width="236" height="146" fill="#1D4ED8" stroke="#111111" stroke-width="2.5" />
+
+    <text x="610" y="102" class="mono" font-size="11" font-weight="700" fill="#FFD23F" letter-spacing="1">SPEC SHEET</text>
+    <line x1="592" y1="112" x2="828" y2="112" stroke="#111111" stroke-width="2" />
+
+    <text x="610" y="138" class="mono" font-size="11" font-weight="700" fill="#FFFFFF" opacity="0.88">HANDLE</text>
+    <text x="810" y="138" class="sans" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="end">@ryzecl</text>
+    <line x1="610" y1="150" x2="810" y2="150" stroke="#FFFFFF" stroke-width="1" opacity="0.35" />
+
+    <text x="610" y="174" class="mono" font-size="11" font-weight="700" fill="#FFFFFF" opacity="0.88">BASE</text>
+    <text x="810" y="174" class="sans" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="end">Indonesia</text>
+    <line x1="610" y1="186" x2="810" y2="186" stroke="#FFFFFF" stroke-width="1" opacity="0.35" />
+
+    <text x="610" y="210" class="mono" font-size="11" font-weight="700" fill="#FFFFFF" opacity="0.88">FOCUS</text>
+    <text x="810" y="210" class="sans" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="end">Full-Stack</text>
+  </g>
+
+  <!-- Vermilion focal accent stamp -->
+  <g class="anim-stamp" transform="rotate(-2.5 704 246)">
+    <rect x="572" y="229" width="268" height="39" rx="3" fill="#111111" />
+    <rect x="568" y="225" width="268" height="39" rx="3" fill="#C42E14" stroke="#111111" stroke-width="2.5" />
+    <text x="702" y="249" class="mono" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.4">OPEN TO INTERNSHIP &amp; COLLAB</text>
+  </g>
+</svg>

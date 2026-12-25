@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 112" width="880" height="112" role="img" aria-labelledby="footer-light-title">
+  <title id="footer-light-title">Colophon: Keep exploring, build with clean code, never stop learning. Ryzecl, Horizon University Indonesia, JDNirwana</title>
+  <style>
+    .sans { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Consolas', 'SFMono-Regular', 'Liberation Mono', monospace; }
+  </style>
+
+  <!-- Hard offset shadow -->
+  <rect x="13" y="13" width="858" height="90" fill="#111111" />
+
+  <!-- Left 60%: Ochre motto panel -->
+  <rect x="8" y="8" width="520" height="90" fill="#FFD23F" stroke="#111111" stroke-width="3" />
+  <text x="30" y="46" class="sans" font-size="15.5" font-weight="800" fill="#111111">"Keep exploring, build with clean code, never stop learning."</text>
+  <text x="30" y="72" class="mono" font-size="12.5" font-weight="700" fill="#111111">Always learning, always shipping.</text>
+
+  <!-- Right 40%: Ink colophon panel -->
+  <rect x="528" y="8" width="338" height="90" fill="#111111" stroke="#111111" stroke-width="3" />
+  <text x="550" y="38" class="mono" font-size="12" font-weight="700" fill="#FFD23F" letter-spacing="0.8">COLOPHON // @RYZECL</text>
+  <text x="550" y="61" class="mono" font-size="11" font-weight="700" fill="#FAF6EA" letter-spacing="0.4">HORIZON UNIVERSITY ID · JDNIRWANA</text>
+
+  <!-- 3-color print registration swatches -->
+  <text x="550" y="82" class="mono" font-size="10" font-weight="700" fill="#C4BEB0" letter-spacing="0.6">PALETTE</text>
+  <rect x="786" y="70" width="14" height="14" fill="#1D4ED8" stroke="#FAF6EA" stroke-width="1.5" />
+  <rect x="806" y="70" width="14" height="14" fill="#FFD23F" stroke="#FAF6EA" stroke-width="1.5" />
+  <rect x="826" y="70" width="14" height="14" fill="#FF6B4A" stroke="#FAF6EA" stroke-width="1.5" />
+</svg>
