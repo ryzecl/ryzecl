@@ -1,6 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 56" width="236" height="56" role="img" aria-labelledby="btn-rp-dark-title">
-  <title id="btn-rp-dark-title">Browse All Repositories</title>
-  <rect x="8" y="8" width="224" height="44" rx="3" fill="#FFD23F" />
-  <rect x="4" y="4" width="224" height="44" rx="3" fill="#1E3A8A" stroke="#FAF6EA" stroke-width="2.5" />
-  <text x="116" y="31" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="800" fill="#FAF6EA" text-anchor="middle" letter-spacing="0.8">ALL REPOSITORIES</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 44" width="184" height="44" role="img" aria-labelledby="btn-rp-dark-title">
+  <title id="btn-rp-dark-title">All Repositories</title>
+  <style>
+    .semibold { font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="182" height="42" rx="8" fill="#111111" stroke="#858585" stroke-width="1.5" />
+  <text x="92" y="27" class="semibold" font-size="13.5" fill="#FFFFFF" text-anchor="middle">All Repositories</text>
 </svg>
