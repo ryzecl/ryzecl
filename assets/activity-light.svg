@@ -22,21 +22,21 @@
   <text x="804" y="28" class="mono" font-size="11" font-weight="500" fill="#595959" text-anchor="end">UPDATED 2026-12-30</text>
 
   <rect x="36" y="56" width="66" height="24" rx="6" fill="#F5F5F5" stroke="#E5E5E5" stroke-width="1" />
-  <text x="69" y="72" class="mono" font-size="11" font-weight="500" fill="#000000" text-anchor="middle">2bfd019</text>
-  <text x="116" y="72" class="semibold" font-size="12.5" fill="#000000">ryzecl</text>
-  <text x="246" y="72" class="sans" font-size="12.5" fill="#525252">style: redesign profile README to Manrope monochrome th...</text>
+  <text x="69" y="72" class="mono" font-size="11" font-weight="500" fill="#000000" text-anchor="middle">e12fa75</text>
+  <text x="116" y="72" class="semibold" font-size="12.5" fill="#000000">point-of-sale</text>
+  <text x="246" y="72" class="sans" font-size="12.5" fill="#525252">feat(online-ordering): add daily store PIN, read-only s...</text>
   <text x="804" y="72" class="mono" font-size="11" font-weight="500" fill="#595959" text-anchor="end">2026-12-30</text>
   <line x1="36" y1="94" x2="804" y2="94" stroke="#E5E5E5" stroke-width="1" />
   <rect x="36" y="108" width="66" height="24" rx="6" fill="#F5F5F5" stroke="#E5E5E5" stroke-width="1" />
-  <text x="69" y="124" class="mono" font-size="11" font-weight="500" fill="#000000" text-anchor="middle">f486df3</text>
-  <text x="116" y="124" class="semibold" font-size="12.5" fill="#000000">ryzecl</text>
-  <text x="246" y="124" class="sans" font-size="12.5" fill="#525252">feat: add double-feature movie parody tickets, now stri...</text>
-  <text x="804" y="124" class="mono" font-size="11" font-weight="500" fill="#595959" text-anchor="end">2026-12-25</text>
+  <text x="69" y="124" class="mono" font-size="11" font-weight="500" fill="#000000" text-anchor="middle">9d1fc0d</text>
+  <text x="116" y="124" class="semibold" font-size="12.5" fill="#000000">point-of-sale</text>
+  <text x="246" y="124" class="sans" font-size="12.5" fill="#525252">feat(online-ordering): add printable table QR cards, pe...</text>
+  <text x="804" y="124" class="mono" font-size="11" font-weight="500" fill="#595959" text-anchor="end">2026-12-30</text>
   <line x1="36" y1="146" x2="804" y2="146" stroke="#E5E5E5" stroke-width="1" />
   <rect x="36" y="160" width="66" height="24" rx="6" fill="#F5F5F5" stroke="#E5E5E5" stroke-width="1" />
-  <text x="69" y="176" class="mono" font-size="11" font-weight="500" fill="#000000" text-anchor="middle">f60d922</text>
-  <text x="116" y="176" class="semibold" font-size="12.5" fill="#000000">ryzecl</text>
-  <text x="246" y="176" class="sans" font-size="12.5" fill="#525252">feat: redesign profile README with Neo-Brutalist Zine d...</text>
-  <text x="804" y="176" class="mono" font-size="11" font-weight="500" fill="#595959" text-anchor="end">2026-12-25</text>
+  <text x="69" y="176" class="mono" font-size="11" font-weight="500" fill="#000000" text-anchor="middle">b19fff1</text>
+  <text x="116" y="176" class="semibold" font-size="12.5" fill="#000000">point-of-sale</text>
+  <text x="246" y="176" class="sans" font-size="12.5" fill="#525252">feat(online-ordering): add dynamic homepage storefront...</text>
+  <text x="804" y="176" class="mono" font-size="11" font-weight="500" fill="#595959" text-anchor="end">2026-12-30</text>
   
 </svg>
