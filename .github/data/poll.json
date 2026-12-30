@@ -1,5 +1,7 @@
 {
   "question": "Which JS/TS runtime do you reach for first?",
-  "updatedAt": null,
-  "voters": {}
+  "updatedAt": "2026-12-30",
+  "voters": {
+    "ryzecl": "bun"
+  }
 }
