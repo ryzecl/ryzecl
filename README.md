@@ -77,6 +77,14 @@
 </p>
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
+    <img alt="Recent public commits by ryzecl, refreshed automatically every 6 hours" src="./assets/activity-light.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-ecru.vercel.app/api?username=ryzecl&amp;show_icons=true&amp;border_radius=8&amp;bg_color=111111&amp;title_color=FFFFFF&amp;icon_color=FFFFFF&amp;text_color=B3B3B3&amp;border_color=2A2A2A" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-ecru.vercel.app/api?username=ryzecl&amp;show_icons=true&amp;border_radius=8&amp;bg_color=FFFFFF&amp;title_color=000000&amp;icon_color=000000&amp;text_color=525252&amp;border_color=E5E5E5" /><img alt="ryzecl GitHub Stats" src="https://github-readme-stats-eight-ecru.vercel.app/api?username=ryzecl&amp;show_icons=true&amp;border_radius=8&amp;bg_color=FFFFFF&amp;title_color=000000&amp;icon_color=000000&amp;text_color=525252&amp;border_color=E5E5E5" width="412" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-ecru.vercel.app/api/top-langs/?username=ryzecl&amp;layout=compact&amp;langs_count=6&amp;border_radius=8&amp;bg_color=111111&amp;title_color=FFFFFF&amp;text_color=B3B3B3&amp;border_color=2A2A2A" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-ecru.vercel.app/api/top-langs/?username=ryzecl&amp;layout=compact&amp;langs_count=6&amp;border_radius=8&amp;bg_color=FFFFFF&amp;title_color=000000&amp;text_color=525252&amp;border_color=E5E5E5" /><img alt="ryzecl Top Languages" src="https://github-readme-stats-eight-ecru.vercel.app/api/top-langs/?username=ryzecl&amp;layout=compact&amp;langs_count=6&amp;border_radius=8&amp;bg_color=FFFFFF&amp;title_color=000000&amp;text_color=525252&amp;border_color=E5E5E5" width="412" /></picture>
 </p>
@@ -86,6 +94,14 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=ryzecl&amp;border_radius=8&amp;background=111111&amp;border=2A2A2A&amp;stroke=2A2A2A&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=FFFFFF&amp;sideLabels=B3B3B3&amp;dates=A3A3A3" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=ryzecl&amp;border_radius=8&amp;background=FFFFFF&amp;border=E5E5E5&amp;stroke=E5E5E5&amp;ring=000000&amp;fire=000000&amp;currStreakNum=000000&amp;sideNums=000000&amp;currStreakLabel=000000&amp;sideLabels=525252&amp;dates=595959" />
     <img alt="ryzecl GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=ryzecl&amp;border_radius=8&amp;background=FFFFFF&amp;border=E5E5E5&amp;stroke=E5E5E5&amp;ring=000000&amp;fire=000000&amp;currStreakNum=000000&amp;sideNums=000000&amp;currStreakLabel=000000&amp;sideLabels=525252&amp;dates=595959" width="640" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ryzecl/ryzecl/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ryzecl/ryzecl/output/snake-light.svg" />
+    <img alt="Monochrome contribution snake generated daily from ryzecl's GitHub activity" src="https://raw.githubusercontent.com/ryzecl/ryzecl/output/snake-light.svg" width="100%" />
   </picture>
 </p>
 
@@ -107,6 +123,41 @@
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ticket-deadpool-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/ticket-deadpool-light.svg" /><img alt="Deadpool and Wolverine parody ticket: Maintaining legacy PHP till you're 90." src="./assets/ticket-deadpool-light.svg" width="412" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ticket-dilan-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/ticket-dilan-light.svg" /><img alt="Dilan dev parody ticket: node_modules itu berat, biar Bun aja." src="./assets/ticket-dilan-light.svg" width="412" /></picture>
+</p>
+
+<details>
+  <summary><strong>Behind the Build: Spec-Driven Workflow &amp; Profile Architecture</strong></summary>
+
+  - **Workflow:** Every project starts with schemas, API contracts, and scoped tasks before UI code.
+  - **Design system:** Monochrome Manrope Typography tokens defined in [`DESIGN.md`](./DESIGN.md), rendered as dual-theme light/dark SVGs.
+  - **Automations:**
+    - [`.github/workflows/snake.yml`](./.github/workflows/snake.yml): generates the monochrome contribution snake daily on the `output` branch.
+    - [`.github/workflows/activity.yml`](./.github/workflows/activity.yml): refreshes recent public commits every 6 hours via Bun.
+    - [`.github/workflows/poll.yml`](./.github/workflows/poll.yml): tallies community poll votes submitted through pre-filled GitHub Issues and closes them automatically.
+
+</details>
+
+<br />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-play-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-play-light.svg" />
+    <img alt="Section 06: Interactive Poll, Bun vs Node.js" src="./assets/sec-play-light.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/poll-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/poll-light.svg" />
+    <img alt="Live community poll: Which JS/TS runtime do you reach for first? Bun vs Node.js." src="./assets/poll-light.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ryzecl/ryzecl/issues/new?title=poll%3Abun&amp;body=Click+Submit+to+cast+your+vote+for+Bun.+A+GitHub+Action+will+update+the+profile+poll+and+close+this+issue+automatically."><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-vote-bun-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-vote-bun-light.svg" /><img alt="Vote for Bun" src="./assets/btn-vote-bun-light.svg" height="44" /></picture></a>
+  <a href="https://github.com/ryzecl/ryzecl/issues/new?title=poll%3Anode&amp;body=Click+Submit+to+cast+your+vote+for+Node.js.+A+GitHub+Action+will+update+the+profile+poll+and+close+this+issue+automatically."><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-vote-node-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-vote-node-light.svg" /><img alt="Vote for Node.js" src="./assets/btn-vote-node-light.svg" height="44" /></picture></a>
 </p>
 
 <br />

@@ -1,0 +1,64 @@
+name: Interactive Profile Poll
+
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: poll-votes
+  cancel-in-progress: false
+
+jobs:
+  vote:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+
+      - name: Record vote and render poll SVGs
+        id: poll
+        if: github.event_name == 'issues'
+        run: bun run .github/scripts/render-poll.ts --from-issue
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+
+      - name: Re-render poll SVGs (manual dispatch)
+        if: github.event_name == 'workflow_dispatch'
+        run: bun run .github/scripts/render-poll.ts
+
+      - name: Commit updated poll results
+        if: steps.poll.outputs.recorded == 'true' || github.event_name == 'workflow_dispatch'
+        run: |
+          if git diff --quiet .github/data/poll.json assets/poll-light.svg assets/poll-dark.svg; then
+            echo "No poll changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/data/poll.json assets/poll-light.svg assets/poll-dark.svg
+          git commit -m "chore(bot): record poll vote [skip ci]"
+          git pull --rebase origin main
+          git push origin main
+
+      - name: Confirm vote and close issue
+        if: github.event_name == 'issues' && steps.poll.outputs.recorded == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          CHOICE: ${{ steps.poll.outputs.choice }}
+          BUN_COUNT: ${{ steps.poll.outputs.bun_count }}
+          NODE_COUNT: ${{ steps.poll.outputs.node_count }}
+          TOTAL: ${{ steps.poll.outputs.total }}
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --body "Vote recorded for **$CHOICE**. Current tally: Bun $BUN_COUNT, Node.js $NODE_COUNT ($TOTAL total). Refresh the profile README to see the updated bar."
+          gh issue close "$ISSUE_NUMBER" --reason completed

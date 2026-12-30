@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 44" width="180" height="44" role="img" aria-labelledby="btn-vb-dark-title">
+  <title id="btn-vb-dark-title">Vote for Bun</title>
+  <style>
+    .semibold { font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="178" height="42" rx="8" fill="#FFFFFF" />
+  <text x="90" y="27" class="semibold" font-size="13.5" fill="#000000" text-anchor="middle">Vote for Bun</text>
+</svg>
